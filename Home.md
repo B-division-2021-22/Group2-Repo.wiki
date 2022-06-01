@@ -65,17 +65,17 @@ _step 1: Prepare a list of Design constraints_
 |03|dimensions of machine should be 25cm* 25cm* 20cm|
 |04|Machine should work continuously for 15 minutes|
  
-### Problem definition version 1.2
+### Problem definition version 1.2:-
 Design the automatic loading and unloading portable machine which is capable to do work accurately with a defined place and time. Machine should hold the weight of 500gm , it should work for 15 minutes continuously and should not cost more than 5000rs of dimension 25cm* 25cm* 25cm.
 
 ## Establish functions:-
 step 1:Prepare a list of design functions
-|sl.No|functions|
+|Sl.No|functions|
 |-----|---------|
 |1|Buzzer should be fitted for giving overload alert| 
 |2|Indicate that process has been completed to the user|
 |3|Machine should detect the obstacles|
 
-## Problem defination version 1.3:-
+### Problem defination version 1.3:-
 Design the automatic loading and unloading portable machine which is capable to do the work accurately with a defined place and time . Machine should hold the weight of 500gm, it should work for 15 minutes continously and should not cost more than 5000rs of dimension 25cm* 25cm* 25cm. Machine should be 
 fitted with a buzzzer for giving overload alert, it should indicate that process has been completed and should detect the obstacles.
