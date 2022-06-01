@@ -1,3 +1,11 @@
+
+
+
+
+
+
+
+
 # 1.problem definition
 ##  Need statement:
 A belgaum based hydraulic industry needs a automatic loading and unloading of raw materials and finished products to increase productivity and reduce the human effort and ensure the labour safety.
@@ -29,8 +37,8 @@ A belgaum based hydraulic industry needs a automatic loading and unloading of ra
 |3.|pollution|Machine should be eco-friendly.|
 |4.|materials to be used|non-toxic and light weight material should be used.|
 
-##1.3 Identifying Client's Objectives
-_step 1: Prepare a list of design objectives_
+## 1.3 Identifying Client's Objectives
+ step 1: Prepare a list of design objectives_
 
 |Tabel 3: objectives identified|
 |--------------------------------------------------------|
@@ -44,7 +52,8 @@ _step 1: Prepare a list of design objectives_
 
 ### Problem definition version 1.1:-
 
-Design a automatic loading and unloading machine ,which is able to do accurate loading-unloading, it should be portable and eco-friendly.
+
+Design the automatic loading and unoading portable machine which is capable to do work accurately with a defined place and time.
 
 ## 1.4 Identitfy constraints
 
@@ -54,4 +63,19 @@ _step 1: Prepare a list of Design constraints_
 |01|Machine should hold utmost 500gm|
 |02|Machine should not cost more than 5000Rs|
 |03|dimensions of machine should be 25cm* 25cm* 20cm|
+|04|Machine should work continuously for 15 minutes|
+ 
 ### Problem definition version 1.2
+Design the automatic loading and unloading portable machine which is capable to do work accurately with a defined place and time. Machine should hold the weight of 500gm , it should work for 15 minutes continuously and should not cost more than 5000rs of dimension 25cm* 25cm* 25cm.
+
+## Establish functions:-
+step 1:Prepare a list of design functions
+|sl.No|functions|
+|-----|---------|
+|1|Buzzer should be fitted for giving overload alert| 
+|2|Indicate that process has been completed to the user|
+|3|Machine should detect the obstacles|
+
+## Problem defination version 1.3:-
+Design the automatic loading and unloading portable machine which is capable to do the work accurately with a defined place and time . Machine should hold the weight of 500gm, it should work for 15 minutes continously and should not cost more than 5000rs of dimension 25cm* 25cm* 25cm. Machine should be 
+fitted with a buzzzer for giving overload alert, it should indicate that process has been completed and should detect the obstacles.
