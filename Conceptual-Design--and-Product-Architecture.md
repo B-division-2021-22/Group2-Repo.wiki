@@ -16,6 +16,29 @@ Table 1:List of all identified functions
 |-------------------------------------|
 |<img src="https://user-images.githubusercontent.com/105427839/171615041-6b91e506-b797-4085-af86-e805d49673c6.jpeg" width="200" height="250">|
 
+#2.3 Functional clustering
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+##2.5 Establishing Means -Flow chart
+|Functions| Mean 1|Mean 2|Mean 3|Mean 4|
+|----------|-------|------|------|------|
+|lift accuracy|fork lift<img src="https://user-images.githubusercontent.com/105427839/171617422-ce9d01b8-7344-4681-bcc9-5f18bd4a5ded.jpeg" width="100" height="50">|
+
+
 
 
 
