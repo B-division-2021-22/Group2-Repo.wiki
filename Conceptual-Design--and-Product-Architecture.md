@@ -14,7 +14,8 @@ Table 1:List of all identified functions
 
 |PHOTO|
 |-------------------------------------|
-|<img src="https://user-images.githubusercontent.com/105427839/171613815-73a9c489-5a0d-4a05-aca9-112b40178397.jpeg" width="200" height="250">|
+|<img src="https://user-images.githubusercontent.com/105427839/171615041-6b91e506-b797-4085-af86-e805d49673c6.jpeg" width="200" height="250">|
+
 
 
 
