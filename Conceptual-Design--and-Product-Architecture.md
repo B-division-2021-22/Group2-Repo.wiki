@@ -14,7 +14,7 @@ Table 1:List of all identified functions
 
 |PHOTO|
 |-------------------------------------|
-|<image src="https://WhatsApp Image 2022-06-02 at 4.08.13 PM.jpeg" width="100" height="150">|
+|<image src="https://user-images.githubusercontent.com/105427839/171613815-73a9c489-5a0d-4a05-aca9-112b40178397.jpeg" width="100" height="150">|
 
 
 
