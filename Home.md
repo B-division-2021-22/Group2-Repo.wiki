@@ -6,7 +6,7 @@
 
 
 
-# 1.problem definition
+# 1.Problem Definition
 ##  Need statement:
 A Belgaum based hydraulic industry needs a automatic loading and unloading of raw materials and finished products to increase productivity and reduce the human effort and ensure the labour safety.
 ## 1.1 Question and Answers
@@ -28,7 +28,7 @@ A Belgaum based hydraulic industry needs a automatic loading and unloading of ra
 |11.|Can machine have buzzer for heavy load ?|yes| function|
 
 ## 1.2 Basic Survey and requirements
-|table 2: Obesrvation from a literature survey|
+|Table 2: Obesrvation from a literature survey|
 |---------------------------------------------------------------------------------|
 
 |**Sl.no**|**Oservation from Surveys**|**Requirements**|
