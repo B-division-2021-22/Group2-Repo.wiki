@@ -1,5 +1,5 @@
 # Conceptual Design and Product Architecture
-## Establishing Functions
+## 2.1 Establishing Functions
 Table 1:List of all identified functions
 
 |Sl.no|****functions****|
@@ -12,10 +12,9 @@ Table 1:List of all identified functions
 |6|Unloading the material|
 |7|Indication of the completion of process|
 
-|PHOTO|
-|-------------------------------------|
+## 2.2 Function tree
 |<img src="https://user-images.githubusercontent.com/105427839/171615041-6b91e506-b797-4085-af86-e805d49673c6.jpeg" width="200" height="250">|
-
+|--------------------------------------------------------------------------------------------------------------------------------------------|
 ## 2.3 Functional clustering
 
 |<img src="https://user-images.githubusercontent.com/105427839/171695583-b638903f-d811-475d-bb92-1d20ea653836.jpeg" width="250" Height="250">|
