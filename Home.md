@@ -10,7 +10,7 @@
 ##  Need statement:
 A belgaum based hydraulic industry needs a automatic loading and unloading of raw materials and finished products to increase productivity and reduce the human effort and ensure the labour safety.
 ## 1.1 question and answer
-|Tabel1:questions and answers|
+|Table 1:questions and answers|
 |------------------------------------------------------------------------------------|
 
 |**sl.no**|**questions**|**answers**|**objective/Function/Constraints**|
@@ -28,7 +28,7 @@ A belgaum based hydraulic industry needs a automatic loading and unloading of ra
 |11.|Can machine have buzzer for heavy load ?|yes| function|
 
 ## 1.2 Basic Survey and requirements
-|tabel 2:obesrvation from a literature survey|
+|table 2:obesrvation from a literature survey|
 |---------------------------------------------------------------------------------|
 
 |**sl.no**|**observation from surveys**|**Requirements**|
@@ -41,7 +41,7 @@ A belgaum based hydraulic industry needs a automatic loading and unloading of ra
 ## 1.3 Identifying Client's Objectives
  step 1: Prepare a list of design objectives_
 
-|Tabel 3: objectives identified|
+|Table 3: objectives identified|
 |--------------------------------------------------------|
 
 |sl_no|Objectives|
