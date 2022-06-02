@@ -12,11 +12,9 @@ Table 1:List of all identified functions
 |6|Unloading the material|
 |7|Indication of the completion of process|
 
-
-### Function Tree
 |PHOTO|
-|--------------------------------------------|
-
+|-------------------------------------|
+|<image src="https:/WhatsApp Image 2022-06-02 at 4.08.13 PM.jpeg" width="100" height="150">|
 
 
 
