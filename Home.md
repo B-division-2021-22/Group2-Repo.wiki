@@ -21,10 +21,10 @@ A Belgaum based hydraulic industry needs a automatic loading and unloading of ra
 |11.|Can machine have buzzer for heavy load ?|yes| function|
 
 ## 1.2 Basic Survey and requirements
-|Table 2: Obesrvation from a literature survey|
+|Table 2: Observation from a literature survey|
 |---------------------------------------------------------------------------------|
 
-|**Sl.no**|**Oservation from Surveys**|**Requirements**|
+|**Sl.no**|**Observation from Surveys**|**Requirements**|
 |------|------------------------------|----------------------|
 |1.|weight of machine |It should be easy to carry and transportable.|
 |2.|cost|Machine should be build within 5000Rs.|
