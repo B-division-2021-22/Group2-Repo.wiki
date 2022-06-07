@@ -67,4 +67,4 @@ step 1: Prepare a list of design functions
 |3|Machine should detect the obstacles|
 
 ### Problem definition version 1.3:-
-Design an automatic loading and unloading portable machine which is capable to do the work accurately with a defined place and time . Machine should hold the weight of 500gm, it should work for 15 minutes continuously and should not cost more than Rs5000 of dimension 25cm X 25cm X 20cm. Machine should be fitted with a buzzer for giving overload alert, it should have indication for process has been completed and should detect the obstacles.
+Design an automatic loading and unloading portable machine which is capable to do the work accurately with a defined place and time . Machine should hold the weight of 500gm, it should work for 15 minutes continuously and should not cost more than Rs5000 of dimension 25cm X 25cm X 20cm. Machine should be fitted with a buzzer for giving overload alert, it should have indication for process has been completed to user and should detect the obstacles.
