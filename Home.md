@@ -27,9 +27,8 @@ A Belgaum based hydraulic industry needs a automatic loading and unloading of ra
 |**Sl.no**|**Observation from Surveys**|**Requirements**|
 |------|------------------------------|----------------------|
 |1.|weight of machine |It should be easy to carry and transportable.|
-|2.|cost|Machine should be build within 5000Rs.|
-|3.|pollution|Machine should be eco-friendly.|
-|4.|materials to be used|non-toxic and light weight material should be used.|
+|2.|pollution|Machine should be eco-friendly.|
+|3.|materials to be used|non-toxic and light weight material should be used.|
 
 ## 1.3 Identifying Client's Objectives
  _step 1: Prepare a list of design objectives_
