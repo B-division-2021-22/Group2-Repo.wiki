@@ -8,16 +8,16 @@ A Belgaum based hydraulic industry needs a automatic loading and unloading of ra
 
 |**Sl.no**|**Questions**|**Answers**|**Objective/Function/Constraints**|
 |-----|---------|-------|----------------------------|
-|1.|should the machine be automatic or manual?|the machine should be automatic.|objective|
-|2.|machine should be fixed or portable?|the machine should be portable.|objective|
-|3.|how much load the machine can hold?|less than 500gms!|constraint|
-|4.|will the machine be eco-friendly?|yes|objective|
-|5.|how much will the machine costs?|less than 5000Rs|constraint|
-|6.|how many minutes machine should work?|15min|constraint|
-|7.|what is the size of the machine?|25cm* 25cm* 20cm|constraint|
-|8.|what other features are expected?|it should have indicator for process completion to user|function|
-|9.|what kind of material can be used?|acrylic material |objective|
-|10.|is machine should detect the any obstacles?|yes| function|
+|1.|Should the machine be automatic or manual?|the machine should be automatic.|objective|
+|2.|Machine should be fixed or portable?|the machine should be portable.|objective|
+|3.|How much load the machine can hold?|less than 500gms!|constraint|
+|4.|Will the machine be eco-friendly?|yes|objective|
+|5.|How much will the machine costs?|less than 5000Rs|constraint|
+|6.|How many minutes machine should work?|15min|constraint|
+|7.|What is the size of the machine?|25cm* 25cm* 20cm|constraint|
+|8.|What other features are expected?|it should have indicator for process completion to user|function|
+|9.|What kind of material can be used?|acrylic material |objective|
+|10.|Is machine should detect the any obstacles?|yes| function|
 |11.|Can machine have buzzer for heavy load ?|yes| function|
 
 ## 1.2 Basic Survey and requirements
@@ -26,9 +26,9 @@ A Belgaum based hydraulic industry needs a automatic loading and unloading of ra
 
 |**Sl.no**|**Observation from Surveys**|**Requirements**|
 |------|------------------------------|----------------------|
-|1.|weight of machine |It should be easy to carry and transportable.|
-|2.|pollution|Machine should be eco-friendly.|
-|3.|materials to be used|non-toxic and light weight material should be used.|
+|1.|Weight of machine |It should be easy to carry and transportable.|
+|2.|Pollution|Machine should be eco-friendly.|
+|3.|Materials to be used|non-toxic and light weight material should be used.|
 
 ## 1.3 Identifying Client's Objectives
  _step 1: Prepare a list of design objectives_
@@ -52,7 +52,7 @@ _step 1: Prepare a list of Design constraints_
 |-----|-----------------|
 |01|Machine should hold utmost 500gm|
 |02|Machine should not cost more than Rs5000|
-|03|dimensions of machine should be 25cm x 25cm X 20cm|
+|03|Dimensions of machine should be 25cm x 25cm X 20cm|
 |04|Machine should work continuously for 15 minutes|
  
 ### Problem definition version 1.2:-
