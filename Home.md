@@ -31,7 +31,7 @@ A Belgaum based hydraulic industry needs a automatic loading and unloading of ra
 |3.|Materials to be used|non-toxic and light weight material should be used.|
 
 ## 1.3 Identifying Client's Objectives
- _step 1: Prepare a list of design objectives_
+
 
 |Table 3: Objectives identified|
 |--------------------------------------------------------|
@@ -47,7 +47,7 @@ A Belgaum based hydraulic industry needs a automatic loading and unloading of ra
 
 ## 1.4 Identify constraints
 
-_step 1: Prepare a list of Design constraints_
+
 |Sl_no|Constraints|
 |-----|-----------------|
 |01|Machine should hold utmost 500gm|
@@ -59,7 +59,7 @@ _step 1: Prepare a list of Design constraints_
 Design an automatic loading and unloading portable machine which is capable to do work accurately with a defined place and time. Machine should hold the weight of 500gm , it should work for 15 minutes continuously and should not cost more than Rs5000 of dimension 25cm X 25cm X 20cm.
 
 ##  1.5 Establish functions:-
-step 1: Prepare a list of design functions
+
 |Sl.No|Functions|
 |-----|---------|
 |1|Buzzer should be fitted for giving overload alert| 
