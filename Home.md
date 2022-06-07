@@ -63,7 +63,7 @@ step 1: Prepare a list of design functions
 |Sl.No|Functions|
 |-----|---------|
 |1|Buzzer should be fitted for giving overload alert| 
-|2|Indication for process|
+|2|Indication for process is completed|
 |3|Machine should detect the obstacles|
 
 ### Problem definition version 1.3:-
