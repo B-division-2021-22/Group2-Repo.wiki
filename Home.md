@@ -44,7 +44,7 @@ A Belgaum based hydraulic industry needs a automatic loading and unloading of ra
 |03|Machine should be eco-friendly|
 
 ### Problem definition version 1.1:-
- Design an automatic forklift machine which is able to do loading and unloading accurately .machine should be portable and eco-friendly. 
+ Design an automatic forklift machine which is able to do loading and unloading accurately .Machine should be portable and eco-friendly. 
 
 ## 1.4 Identify constraints
 
